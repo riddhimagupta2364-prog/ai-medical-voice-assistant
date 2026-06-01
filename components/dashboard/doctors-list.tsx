@@ -8,6 +8,7 @@ export default function DoctorsList() {
         <h2 className="text-2xl font-semibold tracking-tight text-foreground">
           AI Specialist Doctors
         </h2>
+        
         <p className="text-sm text-muted-foreground">
           Choose a specialist and start a voice consultation anytime.
         </p>
