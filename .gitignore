@@ -1,3 +1,6 @@
+#hm wo sb rakhte h jo hume github pr push nhi karna hota h like .env file bcz wha pr 
+#hum apne secrets rakhte h like database credentials, API keys etc. jo ki another person database se 
+#connect krke apne project me use kr skta h aur apka data chura skta h. isliye aise files ko .gitignore me add krna chahiye taki wo github pr push na ho.
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
